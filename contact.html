@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+<div class="container nav-container">
+
+<div class="logo">
+<img src="images/logo.png" alt="Logo">
+<h2>Vedash Web Tech</h2>
+</div>
+
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="product.html">Product</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</div>
+
+</div>
+</nav>
+
+<section>
+
+<div class="container">
+
+<h2 class="section-title">Register / Contact Us</h2>
+
+<form class="card">
+
+<label>Full Name</label><br>
+<input type="text" required><br><br>
+
+<label>Email</label><br>
+<input type="email" required><br><br>
+
+<label>Phone Number</label><br>
+<input type="tel" required pattern="[0-9]{10}"><br><br>
+
+<label>Select Date</label><br>
+<input type="date" required><br><br>
+
+<label>Choose Service</label><br>
+
+<select required>
+<option value="">Select</option>
+<option>Website Development</option>
+<option>MERN Development</option>
+<option>UI/UX Design</option>
+<option>Maintenance</option>
+</select>
+
+<br><br>
+
+<label>Project Type</label><br>
+
+<input type="radio" name="project">
+Personal Website
+
+<input type="radio" name="project">
+Business Website
+
+<input type="radio" name="project">
+Web App
+
+<br><br>
+
+<label>Required Features</label><br>
+
+<input type="checkbox"> Authentication <br>
+<input type="checkbox"> Dashboard <br>
+<input type="checkbox"> Payment Gateway <br>
+<input type="checkbox"> API Integration <br>
+
+<br>
+
+<label>Project Description</label><br>
+
+<textarea rows="5"></textarea>
+
+<br><br>
+
+<button class="btn" type="submit">
+Submit
+</button>
+
+<button class="btn" type="reset">
+Reset
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+<p>Vedash Web Tech © 2026</p>
+</footer>
+
+</body>
+</html>
